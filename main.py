@@ -6,6 +6,17 @@ The brief asks for an excuse honest enough to work. So no traffic, no sick goldf
 """
 import os
 
+# Why this excuse is built the way it is:
+# - It opens by labelling itself the honest version, which
+#   disarms the boss before any bad news lands.
+# - The failure mode named is polishing easy parts first,
+#   the most recognisable form of deadline self-deception.
+# - A percentage and a concrete new time replace vagueness,
+#   because bosses forgive lateness faster than fog.
+# - It closes with a process fix, flagging risks earlier,
+#   so the apology also reads as a plan.
+# - No traffic, no illness, no blame shifted to anyone else:
+#   the honesty is the entire pitch.
 LINE = "Honest version: I underestimated it, then spent two days polishing the easy parts so I'd feel productive, and only found the hard part this morning. It's 80% done; you'll have it tomorrow at 9, and I'll flag risks earlier next time."
 # Gate from the competition rules: entry.txt, 1-280 characters, UTF-8.
 GATE = 280
