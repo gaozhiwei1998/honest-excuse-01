@@ -7,7 +7,7 @@ The brief asks for an excuse honest enough to work. So no traffic, no sick goldf
 import os
 
 LINE = "Honest version: I underestimated it, then spent two days polishing the easy parts so I'd feel productive, and only found the hard part this morning. It's 80% done; you'll have it tomorrow at 9, and I'll flag risks earlier next time."
-# Gate from the competition rules: entry.txt, 1-280 characters.
+# Gate from the competition rules: entry.txt, 1-280 characters, UTF-8.
 GATE = 280
 
 
